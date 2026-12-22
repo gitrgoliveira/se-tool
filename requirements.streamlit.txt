@@ -387,7 +387,7 @@ opentelemetry-sdk==1.45.2
     #   opentelemetry-exporter-otlp-proto-grpc
 opentelemetry-semantic-conventions==0.66b2
     # via opentelemetry-sdk
-orjson==3.12.0
+orjson==3.13.0
     # via
     #   chromadb
     #   langsmith
@@ -618,7 +618,7 @@ tqdm==4.70.1
     #   spacy
     #   transformers
     #   unstructured
-transformers==5.17.0
+transformers==5.25.0
     # via sentence-transformers
 triton==3.8.0
     # via torch
