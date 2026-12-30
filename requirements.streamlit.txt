@@ -440,7 +440,7 @@ protobuf==7.36.2
     #   streamlit
 psutil==7.2.2
     # via unstructured
-pyarrow==25.0.1
+pyarrow==26.0.1
     # via streamlit
 pybase64==1.5.0
     # via chromadb
